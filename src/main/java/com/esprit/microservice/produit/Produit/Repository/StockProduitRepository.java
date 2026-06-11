@@ -1,0 +1,12 @@
+package com.esprit.microservice.produit.Produit.Repository;
+
+import com.esprit.microservice.produit.Produit.Entity.StockProduit;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface StockProduitRepository
+        extends JpaRepository<StockProduit, Long> {
+
+    List<StockProduit> findByProduitIdProduit(Long idProduit);
+}
